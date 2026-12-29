@@ -1,0 +1,170 @@
+
+.notes-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.notes-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notes-heading h2 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.notes-heading p {
+  color: #888;
+}
+
+.notes-heading span,
+.note-category {
+  background: #e8edff;
+  color: #4f63c7;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.note-form {
+  background: var(--card-bg, white);
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid var(--border-color, #e5e7eb);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.note-form h3 {
+  margin-bottom: 4px;
+}
+
+.note-form input,
+.note-form textarea,
+.note-form select,
+.notes-toolbar input,
+.notes-toolbar select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font: inherit;
+  outline: none;
+}
+
+.note-form textarea {
+  resize: vertical;
+}
+
+.note-form input:focus,
+.note-form textarea:focus,
+.note-form select:focus,
+.notes-toolbar input:focus,
+.notes-toolbar select:focus {
+  border-color: #6479e8;
+}
+
+.note-form-actions,
+.note-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.note-form button,
+.note-card-actions button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #586ee0;
+  color: white;
+  cursor: pointer;
+}
+
+.note-form .cancel-btn {
+  background: #777;
+}
+
+.notes-toolbar {
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 12px;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.note-card {
+  padding: 20px;
+  border: 1px solid var(--border-color, #e5e7eb);
+  background: var(--card-bg, white);
+  border-radius: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.note-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.note-card-header small {
+  color: #888;
+}
+
+.note-card h3 {
+  overflow-wrap: anywhere;
+}
+
+.note-card p {
+  color: #777;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+.note-card-actions {
+  margin-top: auto;
+}
+
+.note-card-actions .delete-btn {
+  background: #dc5555;
+}
+
+.notes-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 45px 15px;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .notes-toolbar {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .notes-heading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .note-card-header {
+    align-items: flex-start;
+  }
+}

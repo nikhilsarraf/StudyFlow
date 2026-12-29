@@ -1,0 +1,92 @@
+
+.study-timer {
+  padding: 30px;
+  background: #fff;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.study-timer > h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.study-timer > p {
+  color: #777;
+}
+
+.mode-buttons,
+.timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.mode-buttons button,
+.timer-controls button {
+  padding: 11px 24px;
+  border: none;
+  border-radius: 9px;
+  background: #f0f2f5;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.mode-buttons button.active,
+.timer-controls button:first-child {
+  background: #4f46e5;
+  color: white;
+}
+
+.mode-buttons button:hover,
+.timer-controls button:hover {
+  opacity: 0.85;
+}
+
+.timer-display {
+  margin: 35px 0;
+}
+
+.timer-display h1 {
+  font-size: 72px;
+  font-weight: 700;
+  color: #4f46e5;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-display p {
+  color: #777;
+}
+
+.completed-sessions {
+  margin: 30px auto 0;
+  padding: 20px;
+  max-width: 300px;
+  background: #f5f6ff;
+  border-radius: 12px;
+}
+
+.completed-sessions h3 {
+  font-size: 15px;
+  color: #555;
+}
+
+.completed-sessions h2 {
+  font-size: 32px;
+  color: #4f46e5;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .study-timer {
+    padding: 20px 12px;
+  }
+
+  .timer-display h1 {
+    font-size: 55px;
+  }
+}
