@@ -1,16 +1,75 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# StudyFlow — Student Productivity Dashboard
 
-Currently, two official plugins are available:
+A modern and responsive student productivity dashboard built with React. StudyFlow helps students organize their tasks, manage notes, track study sessions, and plan their schedules in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+[Visit StudyFlow](https://nikhilsarraf.github.io/StudyFlow/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- **Dashboard:** View productivity statistics and recent tasks.
+- **Task Management:** Add, edit, delete, and track tasks.
+- **Notes:** Create, edit, delete, and organize study notes.
+- **Study Timer:** Manage study sessions with a study and break timer.
+- **Calendar:** Manage events and organize your schedule.
+- **Settings:** Manage profile and preferences.
+- **Responsive Design:** Works across desktop and mobile screens.
+- **Local Storage:** Save tasks, notes, and calendar events locally.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+- React
+- JavaScript
+- Vite
+- React Router DOM
+- HTML5
+- CSS3
+- Browser Local Storage
+- Git & GitHub
+
+## 💻 Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/nikhilsarraf/StudyFlow.git
+   ```
+
+2. Navigate into the project:
+
+   ```bash
+   cd StudyFlow
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## 📦 Production Build
+
+```bash
+npm run build
+```
+
+## 👨‍💻 Developer
+
+**Nikhil Sarraf**
+
+GitHub: [@nikhilsarraf](https://github.com/nikhilsarraf)
+
+---
+
+Built as a hands-on React learning project.
